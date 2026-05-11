@@ -1,0 +1,194 @@
+:root {
+    --amarillo-fondo: #e5b95f;
+    --morado: #6a2a8b;
+    --celeste: #00b4e0;
+    --azul-ucr: #004671;
+    --blanco: #ffffff;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+/*Contenedor Principal */
+.poster {
+    background-color: var(--amarillo-fondo);
+    width: 400px; 
+    min-height: 700px;
+    padding: 20px;
+    display: grid;
+    grid-template-rows: auto auto auto 1fr auto; /* Define las 5 zonas */
+    gap: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    position: relative;
+    overflow: hidden;
+}
+
+/* 1. Header */
+.header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transform: rotate(-5deg); 
+    margin-top: 20px;
+}
+
+.tag {
+    color: white;
+    font-weight: bold;
+    padding: 5px 15px;
+    font-size: 1.5rem;
+    text-transform: uppercase;
+}
+
+.tag.blue { background-color: var(--celeste); margin-bottom: -5px; }
+.tag.purple { background-color: var(--morado); }
+
+/* 2. Mensaje Central */
+.mensaje {
+    text-align: center;
+    color: var(--morado);
+}
+
+.mensaje p {
+    margin: 5px 0;
+    font-size: 1.2rem;
+}
+
+.mensaje .bold {
+    font-weight: 900;
+    font-size: 1.8rem;
+    text-transform: uppercase;
+}
+
+/* 3. Sección QR */
+.Qr {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    font-size: 0.8rem;
+    color: white;
+}
+
+.box-qr {
+    width: 60px;
+    height: 60px;
+    background-color: white;
+    margin-top: 10px;
+    border: 2px solid white;
+}
+
+/* 4. Personas  */
+.personas {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-end;
+    padding-bottom: 20px; 
+}
+
+.persona-wrapper {
+    width: 45%; 
+    height: 350px;
+    overflow: hidden; 
+    border: 2px solid white; 
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.persona-wrapper img {
+    width: 100%;
+    height: 100%; 
+    object-fit: cover; 
+    object-position: center bottom; 
+}
+
+/* 5. Footer */
+.footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid rgba(255,255,255,0.3);
+    padding-top: 15px;
+}
+
+.footer img {
+    max-height: 40px;
+    max-width: 30%;
+    filter: brightness(0) invert(1); 
+}
+
+:root {
+    --sign-azul: #003865;
+    --sign-gris: #cbd5e0;
+    --white: #ffffff;
+    --celeste-ucr: #00b4e0;
+}
+
+/* Contenedor Principal */
+.sign-board {
+    background-color: var(--sign-azul);
+    width: 380px;
+    border-radius: 4px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    overflow: hidden; 
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.sign-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 25px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    color: var(--white);
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.sign-row:hover {
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+
+.arrow {
+    width: 10px;
+    height: 10px;
+    border-top: 3px solid var(--white);
+    border-right: 3px solid var(--white);
+    transform: rotate(45deg);
+    transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), 
+                border-color 0.3s ease;
+}
+
+.sign-row:hover .arrow {
+    border-color: var(--celeste-ucr);
+    transform: rotate(45deg) translate(5px, -5px); 
+}
+
+.multiline {
+    line-height: 1.2;
+    font-size: 0.95rem;
+}
+
+/* Pie de Página */
+.sign-footer {
+    background-color: var(--sign-gris);
+    margin-top: 15px;
+    padding: 25px 0;
+    text-align: center;
+    border-top-left-radius: 50% 25px;
+    border-top-right-radius: 50% 25px;
+}
+
+.ucr-logo-text {
+    margin: 0;
+    color: var(--sign-azul);
+    font-size: 2.2rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
